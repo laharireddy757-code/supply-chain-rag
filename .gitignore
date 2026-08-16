@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# vector store (rebuild locally, don't commit the db)
+chroma_db/
+
+# os junk
+.DS_Store
+
+# ide
+.vscode/
+.idea/
